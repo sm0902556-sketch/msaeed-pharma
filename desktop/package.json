@@ -1,0 +1,19 @@
+{
+  "name": "msaeed-pharma",
+  "productName": "M saeed Pharma",
+  "version": "1.0.0",
+  "description": "برنامج M saeed Pharma  — المبرمج محمد سعيد 01123840671",
+  "author": "M saeed",
+  "main": "main.js",
+  "scripts": { "dist": "electron-builder --win --publish never" },
+  "devDependencies": { "electron": "33.2.1", "electron-builder": "25.1.8" },
+  "build": {
+    "appId": "com.msaeed.pharmacy",
+    "productName": "M saeed Pharma",
+    "artifactName": "msaeed-pharma-setup.${ext}",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "index.html", "catalog.js", "zxing.min.js", "build/icon.png"],
+    "win": { "target": ["nsis"], "icon": "build/icon.ico" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "shortcutName": "M saeed Pharma", "language": "1025" }
+  }
+}

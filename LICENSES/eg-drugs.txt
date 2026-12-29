@@ -1,0 +1,12 @@
+# Licenses
+
+This project uses dedicated licenses for data and software:
+
+* **Data & Database (`data/`)**: Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Full legal text: [LICENSE-DATA](LICENSE-DATA).
+* **Code & Scripts**: Licensed under the MIT License. Full text: [LICENSE-MIT](LICENSE-MIT).
+
+---
+
+## Attribution Notice
+When using this dataset or derived works, please credit:
+> Egyptian Drug Database (`eg-drugs`) by Mahmoud Mohamed (https://github.com/mahmoudfalous/eg-drugs)
